@@ -2,7 +2,7 @@
  
 **Software engineer** | BS Information Technology, Oakland University (3.8 GPA) | Metro Detroit, MI
  
-I build backend and full-stack applications with Python, Java, and AWS, backed by two years of hands-on enterprise network engineering experience. I like shipping things end to end: from designing the API to debugging the fiber it runs on.
+Junior Programmer at Quest Global, developing and debugging C++ software for automotive systems. I also build backend and full-stack applications using Python, Java, and AWS, with a background in enterprise network engineering. I enjoy solving technical problems, building practical software, and working across the stack—from APIs and cloud services to automotive systems.
  
 📫 [kimmaynard41@gmail.com](mailto:kimmaynard41@gmail.com) | [LinkedIn](https://www.linkedin.com/in/kim-maynard-8a34711b7)
  
@@ -42,6 +42,7 @@ Native Android app that matches students with study partners. Retrofit handles R
 ## Background
  
 - 🎓 BS Information Technology, Oakland University, April 2026 — 3.8 GPA, President's List 2023-2026, Minor in Japanese
+- 💻 Junior Programmer Intern, Quest Global (2026–Present) — Developing and debugging C++ software for GM automotive systems, investigating defects, and implementing code fixes using Jira and Git.
 - 🔧 Network Engineering Intern, University Technology Services (2023-2025) — Cisco switch configuration, VoIP diagnostics, and fiber infrastructure for a campus of thousands
 - 🛠️ Officer, Maker's Club (2023-2026)
 *Currently seeking entry-level software engineering roles: backend, cloud, or Android.*
